@@ -1,0 +1,11 @@
+Order_ID,Order_Date,Region,Category,Product,Customer_Name,Sales,Profit,Quantity
+1001,2025-01-05,North,Technology,Laptop,Arjun Mehta,85000,18000,2
+1002,2025-01-07,West,Furniture,Office Chair,Riya Sharma,22000,5000,3
+1003,2025-01-10,South,Office Supplies,Printer Paper,Karan Verma,4500,1200,10
+1004,2025-01-12,East,Technology,Monitor,Neha Kapoor,18000,4200,2
+1005,2025-01-14,North,Technology,Keyboard,Aman Gupta,3500,900,5
+1006,2025-01-18,West,Furniture,Study Table,Simran Kaur,27000,6500,1
+1007,2025-01-20,South,Technology,Wireless Mouse,Rahul Jain,2500,700,6
+1008,2025-01-23,East,Office Supplies,Stapler,Priya Nair,1200,300,8
+1009,2025-01-28,North,Furniture,Bookshelf,Vikram Singh,16000,3500,2
+1010,2025-02-02,West,Technology,Smartphone,Sanya Malhotra,65000,15000,4
